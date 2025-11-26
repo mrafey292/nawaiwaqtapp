@@ -1,18 +1,23 @@
 {
   "name": "nawaiwaqtapp",
   "version": "0.0.1",
+  "main": "index.js",
   "private": true,
   "scripts": {
-    "android": "react-native run-android",
-    "ios": "react-native run-ios",
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
     "lint": "eslint .",
-    "start": "react-native start",
     "test": "jest"
   },
   "dependencies": {
-    "react": "19.1.1",
-    "react-native": "0.82.1",
     "@react-native/new-app-screen": "0.82.1",
+    "expo": "^54.0.25",
+    "expo-location": "^19.0.7",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-maps": "1.20.1",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {
