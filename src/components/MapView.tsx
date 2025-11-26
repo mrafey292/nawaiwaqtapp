@@ -17,7 +17,7 @@ const ISLAMABAD_RAWALPINDI_REGION: Region = {
   latitudeDelta: 0.2,
   longitudeDelta: 0.2,
 };
-
+// comment
 const MapComponent: React.FC = () => {
   const [region, setRegion] = useState<Region>(ISLAMABAD_RAWALPINDI_REGION);
   const [loading, setLoading] = useState(true);
